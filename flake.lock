@@ -3,11 +3,11 @@
     "arb": {
       "flake": false,
       "locked": {
-        "lastModified": 1794609967,
-        "narHash": "sha256-PqvcGXxE1f41phfGPuAzksuKv55m1ABYuK3jQhNG+yU=",
+        "lastModified": 1795988378,
+        "narHash": "sha256-bIfSW6yZMc+fVGv675ShVGK9jEldtamb46LFAvCnZog=",
         "owner": "broughjt",
         "repo": "arb",
-        "rev": "c2b3db4f95a7c4ca076785f91a4c638a21ee99c8",
+        "rev": "dafbc2ea735085521338b4724d270d5408422ec3",
         "type": "github"
       },
       "original": {

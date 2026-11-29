@@ -102,7 +102,6 @@
                 pname = "arb";
                 version = arb.shortRev;
                 src = "${arb}/emacs";
-                packageRequires = [ epkgsFinal.tomlparse ];
               };
             }
           );
