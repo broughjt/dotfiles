@@ -158,6 +158,7 @@
          ("C-c n i" . arb-insert-node)
          ("C-c n g" . arb-goto-note-at-point)
          ("C-c n c" . arb-new-note)
+         ("C-c n m" . arb-new-barb-module)
          ("C-c n s" . arb-insert-subnode)
          ("C-c n v" . arb-version-node)))
 
