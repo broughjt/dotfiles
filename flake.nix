@@ -42,6 +42,12 @@
     arb.url = "github:broughjt/arb";
     arb.flake = false;
 
+    # Pinned to releases and bumped by hand, since Pi extensions run unsandboxed.
+    pi-subagents.url = "github:nicobailon/pi-subagents/v0.90.0";
+    pi-subagents.flake = false;
+    pi-web-access.url = "github:nicobailon/pi-web-access/v0.48.0";
+    pi-web-access.flake = false;
+
     handoff.url = "github:broughjt/handoff";
     handoff.inputs.nixpkgs.follows = "nixpkgs";
     handoff.inputs.flake-utils.follows = "flake-utils";
@@ -70,6 +76,8 @@
       llm-agents-nix,
       arb,
       handoff,
+      pi-subagents,
+      pi-web-access,
       nixos-raspberrypi,
       home-manager-raspberrypi,
     }:
@@ -124,6 +132,8 @@
         inherit
           llmAgentsOverlay
           handoff
+          pi-subagents
+          pi-web-access
           emacsOverlays
           disko
           impermanence

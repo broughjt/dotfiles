@@ -519,6 +519,40 @@
         "type": "github"
       }
     },
+    "pi-subagents": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795387646,
+        "narHash": "sha256-I8vK89gZ2o6nTL3N0vvE2/BHJVGJMS4m/VspBlsGYvE=",
+        "owner": "nicobailon",
+        "repo": "pi-subagents",
+        "rev": "f8248a7d0851df3dec8313764bd0be89d261003d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nicobailon",
+        "ref": "v0.90.0",
+        "repo": "pi-subagents",
+        "type": "github"
+      }
+    },
+    "pi-web-access": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794550951,
+        "narHash": "sha256-kvxwqQzvUEvBU8URxTCe4hGbWiUa41TbsdtdiM6+GqE=",
+        "owner": "nicobailon",
+        "repo": "pi-web-access",
+        "rev": "896d75bec55e316726db287a870eb166c4e3f40c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nicobailon",
+        "ref": "v0.48.0",
+        "repo": "pi-web-access",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "arb": "arb",
@@ -533,7 +567,9 @@
         "nix-darwin": "nix-darwin",
         "nixos-anywhere": "nixos-anywhere",
         "nixos-raspberrypi": "nixos-raspberrypi",
-        "nixpkgs": "nixpkgs_4"
+        "nixpkgs": "nixpkgs_4",
+        "pi-subagents": "pi-subagents",
+        "pi-web-access": "pi-web-access"
       }
     },
     "systems": {

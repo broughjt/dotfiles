@@ -1,6 +1,8 @@
 {
   llmAgentsOverlay,
   handoff,
+  pi-subagents,
+  pi-web-access,
   emacsOverlays,
   disko,
   impermanence,
@@ -72,7 +74,7 @@
   homeChromium = import ./home/chromium.nix;
   homeChromiumImpermanence = import ./home/impermanence/chromium.nix;
   homeCodex = import ./home/codex.nix;
-  homePiCodingAgent = import ./home/pi-coding-agent.nix;
+  homePiCodingAgent = import ./home/pi-coding-agent.nix { inherit pi-subagents pi-web-access; };
   homeHandoff = {
     imports = [ handoff.homeModules.default ];
     programs.handoff.enable = true;
