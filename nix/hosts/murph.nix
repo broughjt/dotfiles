@@ -45,6 +45,7 @@ nixpkgs.lib.nixosSystem {
               homeClaudeCode
               homeChromium
               homeCodex
+              homeAntigravityCli
               homePiCodingAgent
               homeHandoff
               homeGh

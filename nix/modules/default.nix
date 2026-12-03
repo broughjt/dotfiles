@@ -74,6 +74,7 @@
   homeChromium = import ./home/chromium.nix;
   homeChromiumImpermanence = import ./home/impermanence/chromium.nix;
   homeCodex = import ./home/codex.nix;
+  homeAntigravityCli = import ./home/antigravity-cli.nix;
   homePiCodingAgent = import ./home/pi-coding-agent.nix { inherit pi-subagents pi-web-access; };
   homeHandoff = {
     imports = [ handoff.homeModules.default ];

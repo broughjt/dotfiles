@@ -12,6 +12,7 @@ in
     ./ssh.nix
     ./claude-code.nix
     ./codex.nix
+    ./antigravity-cli.nix
     ./pi-coding-agent.nix
   ];
 

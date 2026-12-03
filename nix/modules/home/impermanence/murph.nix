@@ -17,6 +17,7 @@ in
     ./gnome-desktop.nix
     ./claude-code.nix
     ./codex.nix
+    ./antigravity-cli.nix
     ./pi-coding-agent.nix
     ./chromium.nix
   ];
