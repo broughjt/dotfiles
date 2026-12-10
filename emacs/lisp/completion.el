@@ -6,6 +6,7 @@
 (declare-function marginalia-mode "marginalia" (&optional arg))
 (declare-function vertico-mode "vertico" (&optional arg))
 (declare-function vertico-directory-tidy "vertico-directory" ())
+(declare-function vertico-sort-history-length-alpha "vertico-sort" (list))
 (declare-function global-corfu-mode "corfu" (&optional arg))
 (declare-function corfu-popupinfo-mode "corfu-popupinfo" (&optional arg))
 (declare-function cape-wrap-buster "cape" (fn &rest args))
@@ -20,6 +21,12 @@
   ;; autoload activation disabled, the hook can point at an unloaded function.
   (require 'vertico-directory)
   (add-hook 'rfn-eshadow-update-overlay-hook #'vertico-directory-tidy)
+  ;; Likewise, the sort functions live in vertico-sort, and the default of
+  ;; `vertico-sort-function' is nil unless they are already defined when
+  ;; vertico.el loads, which leaves candidates unsorted and M-x without its
+  ;; recent commands on top.
+  (require 'vertico-sort)
+  (setq vertico-sort-function #'vertico-sort-history-length-alpha)
   (vertico-mode))
 
 (use-package marginalia
@@ -86,6 +93,13 @@
   ;; (setq corfu-popupinfo-delay '(1.25 . 0.5))
   (corfu-popupinfo-mode 1) ; shows documentation next to completions
   (global-corfu-mode))
+
+(use-package dabbrev
+  :custom
+  ;; Match abbreviations case-insensitively, but insert the expansion as it is
+  ;; written.  The default downcases "FooBar" when the input is "foo", and
+  ;; `cape-dabbrev' applies the same rule to its candidates.
+  (dabbrev-case-replace nil))
 
 (use-package cape
   :demand t
